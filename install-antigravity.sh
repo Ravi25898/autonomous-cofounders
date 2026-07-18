@@ -3,7 +3,7 @@
 echo -e "\033[0;36mInstalling Autonomous Cofounders...\033[0m"
 
 TARGET_DIR="$HOME/.gemini/config"
-REPO_RAW_URL="https://raw.githubusercontent.com/Ravi25898/autonomous-cofounders/main"
+REPO_RAW_URL="https://raw.githubusercontent.com/Ravi25898/autonomous-cofounders/master/antigravity"
 
 # Ensure target directories exist
 mkdir -p "$TARGET_DIR/plugins/startup-team/agents/developer"

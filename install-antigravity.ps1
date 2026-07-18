@@ -1,7 +1,7 @@
 Write-Host "Installing Autonomous Cofounders..." -ForegroundColor Cyan
 
 $targetDir = "$env:USERPROFILE\.gemini\config"
-$repoRawUrl = "https://raw.githubusercontent.com/Ravi25898/autonomous-cofounders/main"
+$repoRawUrl = "https://raw.githubusercontent.com/Ravi25898/autonomous-cofounders/master/antigravity"
 
 # Ensure target directories exist
 New-Item -ItemType Directory -Force -Path "$targetDir\plugins\startup-team\agents\developer" | Out-Null
